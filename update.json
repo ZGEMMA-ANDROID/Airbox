@@ -7,6 +7,7 @@
             "packageName": "com.andycodes.tvapp",
             "name": "TVApp",
             "version": "35",
+            "versionCode": 35,
             "url": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
             "filename": "TVApp.apk",
             "changeLog": "latest TVApp 2025-12-23 (23dec)"
@@ -15,9 +16,19 @@
             "packageName": "com.andycodes.tvlistener",
             "name": "TVListener",
             "version": "12",
+            "versionCode": 12,
             "url": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
             "filename": "TVListener.apk",
             "changeLog": "latest TVListener"
+        },
+        {
+            "packageName": "com.andycodes.appupdater",
+            "name": "TVAppUpdater",
+            "version": "2.1",
+            "versionCode": 21,
+            "url": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
+            "filename": "TVAppUpdater.apk",
+            "changeLog": "AppUpdater 2.1: improved TV navigation, app logos and install focus"
         }
     ]
 }
