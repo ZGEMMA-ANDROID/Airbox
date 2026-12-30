@@ -1,0 +1,39 @@
+# Example data
+# systemapp = need a restart after installation
+
+{
+    "packages": [
+        {
+            "packageName": "com.andycodes.tvapp",
+            "name": "TVApp",
+            "version": "35",
+            "versionCode": 35,
+            "url": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
+            "filename": "TVApp.apk",
+            "changeLog": "latest TVApp 2025-12-23 (23dec)",
+            "betaVersion": "40",
+            "betaVersionCode": 40005,
+            "betaUrl": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
+            "betaFilename": "TVAppBeta.apk",
+            "betaChangeLog": "TVApp beta 4.0: refresh startup and improve Multi-EPG navigation and catch-up indicators"
+        },
+        {
+            "packageName": "com.andycodes.tvlistener",
+            "name": "TVListener",
+            "version": "24",
+            "versionCode": 24,
+            "url": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
+            "filename": "TVListener.apk",
+            "changeLog": "TVListener 2.4 release"
+        },
+        {
+            "packageName": "com.andycodes.appupdater",
+            "name": "AppUpdater",
+            "version": "27",
+            "versionCode": 27,
+            "url": "https://github.com/ZGEMMA-ANDROID/apk/raw/main/",
+            "filename": "TVAppUpdater.apk",
+            "changeLog": "AppUpdater 2.7: Keep AppUpdater visible in Test mode"
+        }
+    ]
+}
